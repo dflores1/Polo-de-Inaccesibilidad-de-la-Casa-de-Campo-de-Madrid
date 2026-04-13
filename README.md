@@ -9,6 +9,8 @@ Mi motivación surgió de una pregunta sencilla mientras paseaba por la Casa de 
 **¿Estoy ahora en el punto más alejado de sus límites?**  
 La intuición no basta, y los mapas comerciales no ofrecen una respuesta precisa. Así que decidí calcularlo correctamente usando R.
 
+📄 **[Ver informe completo](https://dflores1.github.io/Polo-de-Inaccesibilidad-de-la-Casa-de-Campo-de-Madrid/)**
+
 ---
 
 ## ¿Qué es el polo de inaccesibilidad?
